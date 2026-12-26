@@ -1,0 +1,27 @@
+# DimensionGate Configuration
+# Supports Adventure MiniMessage tags: https://docs.advntr.dev/minimessage/format.html
+
+prefix: "<dark_gray>[<gold>DimensionGate</gold>]</dark_gray> "
+bypass-permission: "dimensiongate.bypass"
+
+# When true, also blocks cross-dimension PlayerTeleportEvent causes (e.g., plugin teleports or commands)
+# unless the player has the bypass permission.
+block-cross-dimension-teleports: true
+
+# Cooldown in seconds between repeated denial messages to avoid portal-frame chat spam.
+message-cooldown-seconds: 3
+
+dimensions:
+  nether:
+    locked: true
+    # Optional ISO-8601 UTC timestamp for automatic unlock, e.g. "2026-07-01T18:00:00Z"
+    # Leave empty ("") for manual lock/unlock only.
+    unlock-at: ""
+    block-portal-creation: true
+    deny-message: "<red>The Nether is currently locked.</red> <gray>{remaining}</gray>"
+
+  the_end:
+    locked: true
+    unlock-at: ""
+    block-portal-creation: false
+    deny-message: "<red>The End is currently locked.</red> <gray>{remaining}</gray>"

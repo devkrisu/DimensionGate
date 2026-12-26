@@ -1,0 +1,25 @@
+name: DimensionGate
+version: '${version}'
+main: dev.dimensiongate.DimensionGatePlugin
+api-version: '1.21'
+description: Lightweight event-driven dimension progression control for PaperMC servers.
+authors:
+  - DimensionGate Contributors
+
+commands:
+  dimensiongate:
+    description: Manage dimension locks and view progression status.
+    usage: /dgate <status|lock|unlock|reload>
+    aliases:
+      - dgate
+
+permissions:
+  dimensiongate.status:
+    description: Allows checking dimension lock status.
+    default: true
+  dimensiongate.admin:
+    description: Allows locking, unlocking, and reloading DimensionGate.
+    default: op
+  dimensiongate.bypass:
+    description: Allows entering locked dimensions and igniting blocked portals.
+    default: op
